@@ -67,11 +67,11 @@ w("divider.svg", f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 2
 
 # ---------- TERMINAL ----------  (edit email / portfolio / LinkedIn here)
 rows = [("h", "profile"), ("Status", "● Open to internships"), ("Name", "Harshit Arora"), ("Host", "VIT Bhopal (B.Tech CS '27)"),
-        ("Role", "Full Stack Developer"), ("Environment", "VS Code, Git, Figma"), ("Tools", "AWS, Azure, Firebase"),
-        ("Languages", "C, C++, Java, Python, JS, TS"), ("Spoken", "English, Hindi"), ("Focus", "Full Stack, Analytics, AI"),
+        ("Role", "Full Stack Developer"), ("Environment", "GitHub, Docker, Figma"), ("Tools", "GCP, AWS, Azure"),
+        ("Languages", "Python, C++, Java, JS, SQL"), ("Spoken", "English, Hindi"), ("Focus", "Full Stack, Analytics, AI"),
         ("Interests", "APIs, SQL, Product design"), ("Hobbies", "Hackathons, Building, Shipping"),
         ("h", "contact"), ("GitHub", "@harshit1arora"),
-        ("h", "stack"), ("Frontend", "React, Vite, Tailwind"), ("Backend", "Node, Express, Socket.io"), ("Data", "MySQL, PostgreSQL")]
+        ("h", "stack"), ("Frontend", "React.js, React Native, Tailwind"), ("Backend", "FastAPI, Django, Flask, Node.js"), ("Data", "PostgreSQL, Redis, MongoDB")]
 y0, st = 118, 24
 H = y0 + len(rows) * st + 70
 r = ""
@@ -101,11 +101,23 @@ w("terminal.svg", f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 
 </svg>''')
 
 # ---------- STACK ----------
-groups = [("Languages", ["C", "C++", "Java", "Python", "JavaScript", "TypeScript"]),
-          ("Frontend", ["React", "Vite", "Tailwind CSS", "Figma"]),
-          ("Backend", ["Node.js", "Express", "Socket.io", "REST APIs", "Auth"]),
-          ("Data", ["MySQL", "PostgreSQL", "SQL", "Analytics"]),
-          ("Cloud & Tools", ["AWS", "Azure", "Firebase", "Git", "VS Code"])]
+groups = [
+    ('Languages', ['Python', 'C++', 'Java', 'JavaScript', 'SQL', 'HTML5', 'CSS3']),
+    ('Web & mobile', ['React.js', 'React Native', 'Node.js', 'Express.js']),
+    ('Python APIs', ['FastAPI', 'Django', 'Flask', 'REST APIs']),
+    ('AI systems', ['LangChain', 'LangGraph', 'LLMs', 'Multi-agent systems', 'RAG']),
+    ('AI engineering', ['MCP servers', 'Agent evaluation', 'Sarvam AI']),
+    ('ML & vision', ['TensorFlow', 'Keras', 'OpenCV', 'NumPy', 'SciPy', 'Matplotlib']),
+    ('Cloud', ['Google Cloud Platform', 'AWS', 'Azure', 'Docker', 'Kubernetes']),
+    ('Databases', ['PostgreSQL', 'Redis', 'Firestore', 'Supabase', 'MongoDB']),
+    ('Testing & delivery', ['Pytest', 'Postman', 'API testing', 'Test automation', 'Git/GitHub']),
+    ('Developer tools', ['GitHub Actions', 'Claude Code', 'ChatGPT Codex']),
+    ('Design', ['Figma', 'Adobe XD', 'User-centered design', 'Responsive design']),
+    ('Design practice', ['Usability', 'Accessibility']),
+    ('Analytics', ['Power BI', 'Data governance', 'Compliance']),
+    ('Systems', ['Celery', 'Distributed systems', 'Webhooks']),
+    ('Observability', ['Structured logging', 'Observability']),
+]
 sy, rh = 40, 62
 p = ""
 k = 0
@@ -120,14 +132,15 @@ for gi, (g, items) in enumerate(groups):
               f'<text x="{x+wd/2:.0f}" y="{y+26}" text-anchor="middle" font-family="{FONT}" font-size="15" font-weight="600" fill="{tc}">{esc(it)}</text></g>')
         x += wd + 12
         k += 1
+stack_description = ". ".join(f"{name}: {', '.join(items)}" for name, items in groups)
 H2 = sy + len(groups) * rh + 10
-w("stack.svg", f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 {H2}" width="1000" height="{H2}" role="img" aria-label="Tech stack: C, C++, Java, Python, JavaScript, TypeScript, React, Vite, Tailwind, Node.js, Express, Socket.io, MySQL, PostgreSQL, AWS, Azure, Firebase, Git, Figma">
+w("stack.svg", f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 {H2}" width="1000" height="{H2}" role="img" aria-label="{esc(stack_description)}">
 <defs>{BG}{SH}</defs><rect width="1000" height="{H2}" rx="32" fill="url(#bg)"/>
 <rect x="20" y="16" width="960" height="{H2-32}" rx="24" fill="#fff" filter="url(#sh)"/>{p}</svg>''')
 
 # ---------- PROJECTS ----------
 projects = [("WalSpectra", "W", ["Scalable full-stack product with", "clean UI and solid API design."], ["MERN", "REST APIs"], 0),
-            ("TataBot", "T", ["Chat-based loan and BFSI assistant,", 'a "Loan Buddy" for banking.'], ["Node.js", "Chat UI"], 1.3),
+            ("TataBot", "T", ["Chat-based loan and BFSI assistant,", 'a "Loan Buddy" for banking.'], ["LangGraph", "FastMCP"], 1.3),
             ("GuruVaani", "G", ["AI assistant built for teachers", "and classrooms."], ["AI", "Web"], 2.6)]
 for i, (nm, ch, d, tags, dl) in enumerate(projects):
     tg, x = "", 36
