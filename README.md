@@ -59,7 +59,7 @@ I'm a Computer Science student (2023–2027) who builds full-stack products with
 ## Achievements
 
 - **Signant Health** — Incoming IT Business Automation Intern, starting January 2027.
-- **Bajaj Capital** — Received a pre-placement offer after my Data Analyst internship.
+- **Bajaj Capital** — Data Analyst + AI Engineer Intern
 - **Microsoft Learn Student Ambassadors** — Won Best of AI.
 - **Google Student Ambassador** — Recognized among the program's top leaders nationally.
 - **BrAINWARS 2026, Bain & Company** — National finalist in the top 1%.
@@ -68,6 +68,7 @@ I'm a Computer Science student (2023–2027) who builds full-stack products with
 - **Deloitte Hacksplosion 2026 and ET GenAI Hackathon** — Reached the semifinals in both competitions.
 - **Flipkart GRiD 7.0 and GrabHack** — Qualified in both national-level hackathons.
 - **NPTEL Marketing Analytics** — Earned certification with a score of 90% in April 2026.
+
 
 <div align="center">
 <img src="assets/divider.svg" width="100%" alt=""/>
