@@ -6,11 +6,7 @@
 
 <br/>
 
-<a href="https://github.com/harshit1arora"><img src="https://img.shields.io/badge/GitHub-harshit1arora-1d1d1f?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME"><img src="https://img.shields.io/badge/LinkedIn-Connect-FF9F0A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://YOUR_PORTFOLIO_LINK"><img src="https://img.shields.io/badge/Portfolio-Visit-FF6A00?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-<a href="https://YOUR_RESUME_LINK"><img src="https://img.shields.io/badge/Resume-View-FFC400?style=for-the-badge&logo=googledrive&logoColor=1d1d1f" alt="Resume"/></a>
-<a href="https://github.com/harshit1arora?tab=followers"><img src="https://img.shields.io/github/followers/harshit1arora?style=for-the-badge&logo=github&color=FFD60A&labelColor=1d1d1f" alt="GitHub followers"/></a>
+[GitHub @harshit1arora](https://github.com/harshit1arora)
 
 <br/><br/>
 
@@ -41,9 +37,9 @@ I'm a Computer Science student (2023–2027) who builds full-stack products with
 
 ## 🚀 Featured projects
 
-<a href="https://github.com/harshit1arora/Walspectra"><img src="assets/project-1.svg" width="32%" alt="Walspectra"/></a>
-<a href="https://github.com/harshit1arora/TataBot"><img src="assets/project-2.svg" width="32%" alt="TataBot"/></a>
-<a href="https://github.com/harshit1arora/GuruVani"><img src="assets/project-3.svg" width="32%" alt="GuruVani"/></a>
+<a href="https://github.com/harshit1arora/WalSpectra"><img src="assets/project-1.svg" width="32%" alt="WalSpectra"/></a>
+<a href="https://github.com/harshit1arora/tatabot-loan-buddy"><img src="assets/project-2.svg" width="32%" alt="TataBot"/></a>
+<a href="https://github.com/harshit1arora/GuruVaani"><img src="assets/project-3.svg" width="32%" alt="GuruVaani"/></a>
 
 <br/><br/>
 
@@ -52,10 +48,3 @@ I'm a Computer Science student (2023–2027) who builds full-stack products with
 <img src="assets/footer.svg" width="100%" alt=""/>
 
 </div>
-
-<!--
-BEFORE PUBLISHING: replace the placeholders.
-  1. Badge row above: YOUR_LINKEDIN_USERNAME, YOUR_PORTFOLIO_LINK, YOUR_RESUME_LINK
-  2. assets/terminal.svg: email (you@example.com), portfolio (yourname.dev), LinkedIn (in/your-handle)
-Keep the assets/ folder next to README.md in the harshit1arora/harshit1arora repo.
--->
