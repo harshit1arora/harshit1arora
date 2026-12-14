@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Harshit Arora — Full Stack Developer, Analytics, AI Builder"/>
+<img src="assets/header.svg" width="100%" alt="Harshit Arora - Full Stack Developer, Analytics, AI Builder"/>
 
 <img src="assets/tagline.svg" width="100%" alt="B.Tech CS at VIT Bhopal, building products not demos, open to internships"/>
 
@@ -38,36 +38,36 @@ I'm a Computer Science student (2023–2027) who builds full-stack products with
 <details>
 <summary>Tech stack in text</summary>
 
-- **Languages** — Python, C++, Java, JavaScript, SQL, HTML5, CSS3
-- **Web & mobile** — React.js, React Native, Node.js, Express.js
-- **Python APIs** — FastAPI, Django, Flask, REST APIs
-- **AI systems** — LangChain, LangGraph, LLMs, Multi-agent systems, RAG
-- **AI engineering** — MCP servers, Agent evaluation, Sarvam AI
-- **ML & vision** — TensorFlow, Keras, OpenCV, NumPy, SciPy, Matplotlib
-- **Cloud** — Google Cloud Platform, AWS, Azure, Docker, Kubernetes
-- **Databases** — PostgreSQL, Redis, Firestore, Supabase, MongoDB
-- **Testing & delivery** — Pytest, Postman, API testing, Test automation, Git/GitHub
-- **Developer tools** — GitHub Actions, Claude Code, ChatGPT Codex
-- **Design** — Figma, Adobe XD, User-centered design, Responsive design
-- **Design practice** — Usability, Accessibility
-- **Analytics** — Power BI, Data governance, Compliance
-- **Systems** — Celery, Distributed systems, Webhooks
-- **Observability** — Structured logging, Observability
+- **Languages** - Python, C++, Java, JavaScript, SQL, HTML5, CSS3
+- **Web & mobile** - React.js, React Native, Node.js, Express.js
+- **Python APIs** - FastAPI, Django, Flask, REST APIs
+- **AI systems** - LangChain, LangGraph, LLMs, Multi-agent systems, RAG
+- **AI engineering** - MCP servers, Agent evaluation, Sarvam AI
+- **ML & vision** - TensorFlow, Keras, OpenCV, NumPy, SciPy, Matplotlib
+- **Cloud** - Google Cloud Platform, AWS, Azure, Docker, Kubernetes
+- **Databases** - PostgreSQL, Redis, Firestore, Supabase, MongoDB
+- **Testing & delivery** - Pytest, Postman, API testing, Test automation, Git/GitHub
+- **Developer tools** - GitHub Actions, Claude Code, ChatGPT Codex
+- **Design** - Figma, Adobe XD, User-centered design, Responsive design
+- **Design practice** - Usability, Accessibility
+- **Analytics** - Power BI, Data governance, Compliance
+- **Systems** - Celery, Distributed systems, Webhooks
+- **Observability** - Structured logging, Observability
 
 </details>
 
 ## Achievements
 
-- **Signant Health** — Incoming IT Business Automation Intern, starting January 2027.
-- **Bajaj Capital** — Data Analyst + AI Engineer Intern
-- **Microsoft Learn Student Ambassadors** — Won Best of AI.
-- **Google Student Ambassador** — Recognized among the program's top leaders nationally.
-- **BrAINWARS 2026, Bain & Company** — National finalist in the top 1%.
-- **Amazon ML Summer School 2026** — Selected in the top 2% from a pool of 153,000+ participants.
-- **Visionet Techthon 2026** — National finalist.
-- **Deloitte Hacksplosion 2026 and ET GenAI Hackathon** — Reached the semifinals in both competitions.
-- **Flipkart GRiD 7.0 and GrabHack** — Qualified in both national-level hackathons.
-- **NPTEL Marketing Analytics** — Earned certification with a score of 90% in April 2026.
+- **Signant Health** - Incoming IT Business Automation Intern, starting January 2027.
+- **Bajaj Capital** - Data Analyst + AI Engineer Intern
+- **Microsoft Learn Student Ambassadors** - Won Best of AI.
+- **Google Student Ambassador** - Recognized among the program's top leaders nationally.
+- **BrAINWARS 2026, Bain & Company** - National finalist in the top 1%.
+- **Amazon ML Summer School 2026** - Selected in the top 2% from a pool of 153,000+ participants.
+- **Visionet Techthon 2026** - National finalist.
+- **Deloitte Hacksplosion 2026 and ET GenAI Hackathon** - Reached the semifinals in both competitions.
+- **Flipkart GRiD 7.0 and GrabHack** - Qualified in both national-level hackathons.
+- **NPTEL Marketing Analytics** - Earned certification with a score of 90% in April 2026.
 
 
 <div align="center">
